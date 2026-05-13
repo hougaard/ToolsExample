@@ -1,0 +1,39 @@
+{
+  "id": "8d069e0c-f81c-410c-98ab-30f44485937f",
+  "name": "Agent Tools Example",
+  "publisher": "Hougaard",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "96723d9e-aaeb-4f14-8008-aa0a1267cb36",
+      "name": "Simple Agent Designer",
+      "publisher": "Hougaard",
+      "version": "2.0.0.72"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 71100,
+      "to": 71149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
